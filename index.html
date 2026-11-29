@@ -120,6 +120,8 @@
         if(weekday===6)saturdays.push(d);
         if(weekday===0)sundays.push(d);
       }
+      // 月初が日曜日の場合、同じ週末の土日が横に並ぶよう左列を空ける。
+      if(new Date(year,month,1).getDay()===0)saturdays.unshift(null);
       const count=Math.max(saturdays.length,sundays.length);
       for(let i=0;i<count;i++){
         for(const days of [saturdays,sundays]){
