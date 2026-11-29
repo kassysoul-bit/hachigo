@@ -5,19 +5,37 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#151b24">
   <title>BAR ZERO 八王子｜イベント開催案内</title>
-  <meta name="description" content="BAR ZERO 八王子のイベント情報。11/14 Hang Out、12/19 Breakthrough All Mix Partyの開催案内・チラシ・アクセスはこちら。">
+  <meta name="description" content="BAR ZERO 八王子の週末イベントカレンダー。12/5 Hang Out、12/12 M’s Disco Party、12/19 Breakthrough、2027/1/9 Hang Outの開催案内。">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="BAR ZERO 八王子">
   <meta property="og:title" content="BAR ZERO 八王子｜イベント開催案内">
-  <meta property="og:description" content="BAR ZERO 八王子のイベント情報。11/14 Hang Out、12/19 Breakthrough All Mix Partyの開催案内・チラシ・アクセスはこちら。">
+  <meta property="og:description" content="BAR ZERO 八王子の週末イベントカレンダー。12/5 Hang Out、12/12 M’s Disco Party、12/19 Breakthrough、2027/1/9 Hang Outの開催案内。">
   <meta property="og:url" content="https://kassysoul-bit.github.io/hachigo/">
-  <meta property="og:image" content="https://kassysoul-bit.github.io/hachigo/assets/hangout-main-20261114-v2.jpg">
+  <meta property="og:image" content="https://kassysoul-bit.github.io/hachigo/assets/hangout-main-20261205.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="BAR ZERO 八王子｜イベント開催案内">
-  <meta name="twitter:description" content="BAR ZERO 八王子のイベント情報。11/14 Hang Out、12/19 Breakthrough All Mix Partyの開催案内・チラシ・アクセスはこちら。">
-  <meta name="twitter:image" content="https://kassysoul-bit.github.io/hachigo/assets/hangout-main-20261114-v2.jpg">
+  <meta name="twitter:description" content="BAR ZERO 八王子の週末イベントカレンダー。12/5 Hang Out、12/12 M’s Disco Party、12/19 Breakthrough、2027/1/9 Hang Outの開催案内。">
+  <meta name="twitter:image" content="https://kassysoul-bit.github.io/hachigo/assets/hangout-main-20261205.jpg">
   <link rel="stylesheet" href="./style.css?v=events-20260926">
   <script src="./script.js" defer></script>
+  <style>
+    .weekend-section{padding-top:36px;padding-bottom:36px}
+    .weekend-calendar{max-width:900px;margin:22px auto 0;border:1px solid rgba(180,190,205,.32);border-radius:18px;padding:clamp(12px,3vw,24px);background:rgba(18,25,39,.65)}
+    .weekend-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+    .weekend-toolbar h2{margin:0;font-size:clamp(19px,3vw,27px);text-align:center}
+    .weekend-toolbar button{width:44px;height:44px;flex-shrink:0;border:1px solid rgba(255,255,255,.35);border-radius:12px;background:rgba(255,255,255,.1);color:inherit;font-size:29px;cursor:pointer}
+    .weekend-toolbar button:focus-visible,.weekend-card a:focus-visible{outline:3px solid #ffcd54;outline-offset:3px}
+    .weekend-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+    .weekend-heading{text-align:center;font-weight:700;padding:8px 0;border-radius:8px;background:rgba(255,255,255,.08)}
+    .weekend-heading.sat{color:#80caff}.weekend-heading.sun{color:#ff9c9c}
+    .weekend-card{min-width:0;min-height:95px;padding:12px;border:1px solid rgba(255,255,255,.17);border-radius:11px;background:rgba(255,255,255,.04)}
+    .weekend-card.has-event{background:rgba(39,125,204,.18);border-color:rgba(105,178,255,.45)}
+    .weekend-date{display:block;font-weight:700;margin-bottom:6px}
+    .weekend-card a{display:block;color:#a9ddff;font-weight:700;overflow-wrap:anywhere;text-decoration:underline}
+    .weekend-card small{display:block;margin-top:5px;opacity:.88}
+    .weekend-empty{font-size:13px;opacity:.7}
+    @media(max-width:390px){.weekend-card{padding:9px;min-height:90px}.weekend-grid{gap:6px}.weekend-card a{font-size:13px}.weekend-toolbar button{width:40px;height:40px}}
+  </style>
   <!-- Facebook Pixel Code -->
   <script>
     !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -33,9 +51,18 @@
 <body>
   <!-- Facebook Pixel: JavaScript無効時の計測 -->
   <noscript><img height="1" width="1" alt="" style="display:none;width:1px;height:1px" src="https://www.facebook.com/tr?id=1587952066306458&amp;ev=PageView&amp;noscript=1"></noscript>
-  <a class="skip" href="#schedule-title">本文へ</a>
-  <header class="header" id="top"><a class="wordmark" href="#top" aria-label="EVENT BAR ZERO BASE 八王子 トップ">EVENT BAR<br>ZERO BASE　八王子</a><nav aria-label="ページ内案内"><a href="#floors">フロア紹介</a><a href="#schedule-title">開催概要</a><a href="#access">アクセス</a></nav></header>
+  <a class="skip" href="#weekend-calendar-title">本文へ</a>
+  <header class="header" id="top"><a class="wordmark" href="#top" aria-label="EVENT BAR ZERO BASE 八王子 トップ">EVENT BAR<br>ZERO BASE　八王子</a><nav aria-label="ページ内案内"><a href="#floors">フロア紹介</a><a href="#weekend-calendar">週末カレンダー</a><a href="#schedule-title">開催概要</a><a href="#access">アクセス</a></nav></header>
   <main>
+    <section class="section weekend-section" id="weekend-calendar" aria-labelledby="weekend-calendar-title">
+      <p class="section-label">WEEKEND EVENT CALENDAR</p>
+      <h1 id="weekend-calendar-title">週末イベントカレンダー</h1>
+      <p class="day-description">土曜・日曜だけを表示。イベント名を押すと開催案内へ移動します。</p>
+      <div class="weekend-calendar">
+        <div class="weekend-toolbar"><button type="button" id="weekend-prev" aria-label="前の月">‹</button><h2 id="weekend-month" aria-live="polite"></h2><button type="button" id="weekend-next" aria-label="次の月">›</button></div>
+        <div class="weekend-grid" id="weekend-grid" aria-label="土日のイベント予定"></div>
+      </div>
+    </section>
     <section class="soft" id="next-event" aria-labelledby="schedule-title"><div class="section soul-step-content" style="padding-top:40px"><p class="section-label">NEXT EVENT</p><h1 id="schedule-title" style="font-size:clamp(32px,6vw,56px);line-height:1.3;margin:0 0 16px">12/5 Hang Out</h1><p class="day-description">2026年12月5日（土）15:00〜21:00</p><div class="event-flyers"><figure><figcaption>12/5 Hang Out 開催チラシ</figcaption><a href="./assets/hangout-main-20261205.jpg" target="_blank" rel="noopener noreferrer" aria-label="12/5 Hang Out 開催チラシを拡大（新しいタブ）"><img src="./assets/hangout-main-20261205.jpg" width="1103" height="1426" alt="12/5 Hang Out 開催チラシ" decoding="async"></a></figure><figure><figcaption>12/5 Hang Out タイムスケジュール</figcaption><a href="./assets/hangout-timetable-20261205.jpg" target="_blank" rel="noopener noreferrer" aria-label="12/5 Hang Out タイムスケジュールを拡大（新しいタブ）"><img src="./assets/hangout-timetable-20261205.jpg" width="1092" height="1440" alt="12/5 Hang Out タイムスケジュール" decoding="async"></a></figure></div><p class="lesson-note">画像をタップすると拡大できます。</p></div></section>
     <section class="section soul-step-content" id="ms-disco-party" aria-labelledby="ms-disco-title">
       <p class="section-label">UPCOMING EVENT</p>
@@ -64,12 +91,63 @@
     </section>
     <section class="section soul-step-content" id="upcoming" aria-labelledby="upcoming-title"><p class="section-label">UPCOMING EVENT</p><h2 id="upcoming-title">12/19 Breakthrough</h2><p class="day-description">All Mix Party<br>2026年12月19日（土）14:00〜20:00</p><div class="event-flyers"><figure><figcaption>12/19 Breakthrough 開催チラシ</figcaption><a href="./assets/breakthrough-main-20261219.jpg" target="_blank" rel="noopener noreferrer" aria-label="12/19 Breakthrough 開催チラシを拡大（新しいタブ）"><img src="./assets/breakthrough-main-20261219.jpg" width="942" height="1670" alt="12/19 Breakthrough 開催チラシ" decoding="async"></a></figure><figure><figcaption>12/19 Breakthrough タイムスケジュール</figcaption><a href="./assets/breakthrough-timetable-20261219.jpg" target="_blank" rel="noopener noreferrer" aria-label="12/19 Breakthrough タイムスケジュールを拡大（新しいタブ）"><img src="./assets/breakthrough-timetable-20261219.jpg" width="1100" height="1430" alt="12/19 Breakthrough タイムスケジュール" decoding="async"></a></figure></div><p class="lesson-note">画像をタップすると拡大できます。</p></section>
     <section class="section soul-step-content" id="newyear" aria-labelledby="newyear-title"><p class="section-label">UPCOMING EVENT</p><h2 id="newyear-title">1/9 Hang Out<br>NEW YEAR PARTY</h2><p class="day-description">2027年1月9日（土）14:00〜20:00</p><div class="event-flyers" style="max-width:520px;margin-left:auto;margin-right:auto;grid-template-columns:minmax(0,1fr)"><figure><figcaption>1/9 Hang Out NEW YEAR PARTY 開催チラシ</figcaption><a href="./assets/hangout-newyear-20270109.jpg" target="_blank" rel="noopener noreferrer" aria-label="1/9 Hang Out NEW YEAR PARTY 開催チラシを拡大（新しいタブ）"><img src="./assets/hangout-newyear-20270109.jpg" width="1024" height="1536" alt="1/9 Hang Out NEW YEAR PARTY 開催チラシ" decoding="async"></a></figure></div><p class="lesson-note">画像をタップすると拡大できます。</p></section>
-    <section class="soft" id="halloween-thanks" aria-labelledby="halloween-thanks-title"><div class="section soul-step-content"><p class="section-label">開催のお礼</p><h2 id="halloween-thanks-title" style="font-size:clamp(22px,3vw,30px)">ハロウィン2DAYS PARTY</h2><p>BAR ZERO八王子 ハロウィン2DAYS PARTYにご来場いただき、ありがとうございました。</p><p>10/24のM’s Disco party、10/25の歌謡DISCO祭り スペシャルと、2日間で総勢100名以上の皆さまにご参加いただきました。</p><p>それぞれ違った音楽と楽しみ方の中で、皆さまと素敵な時間を過ごすことができました。</p><p>ご来場いただいた皆さま、出演者・関係者の皆さまに心より感謝いたします。</p><p>次回のイベントも、ぜひお楽しみに！</p></div></section>
     <section class="section" id="floors"><div class="section-label">フロア紹介</div><h2>2つのフロアを、自由に。</h2><div class="floor-grid"><article class="floor" id="floor2"><div id="floor2-image"><img src="./assets/floor2.jpg" alt="BAR ZERO 2F DISCO FLOORの店内" width="1179" height="873" loading="lazy" decoding="async" ></div><div class="floor-copy"><p class="floor-number">2F</p><h3>DISCO FLOOR</h3><p class="genres">DISCO / SOUL / FUNK<br>EUROBEAT / R&B</p><p>懐かしいディスコサウンドを中心に、踊るのはもちろん、ドリンクを飲みながら音楽を楽しむこともできます。</p></div></article><article class="floor" id="floor3"><div id="floor3-image"><img src="./assets/floor3.jpg" alt="照明の入ったBAR ZERO 3F CLUB FLOOR" width="1179" height="867" loading="lazy" decoding="async" ></div><div class="floor-copy"><p class="floor-number">3F</p><h3>CLUB FLOOR</h3><p class="genres">R&B / HIP HOP<br>CLUB MUSIC</p><p>クラブミュージックを中心に、照明の入ったフロアで自由に音楽とダンスを楽しめます。</p></div></article></div></section>
     <section class="section" id="atmosphere"><div class="section-label">ATMOSPHERE</div><h2>実際のイベント・会場イメージ</h2><div class="gallery" id="gallery"><figure><img src="./assets/event01.jpg" alt="DJブース側から見たBAR ZEROのイベント風景" width="1179" height="659" loading="lazy" decoding="async" ><figcaption>音楽を楽しむ、実際のイベント風景</figcaption></figure><figure><img src="./assets/lounge.jpg" alt="テーブルを囲むBAR ZEROのソファ席" width="890" height="867" loading="lazy" decoding="async" ><figcaption>座って過ごせるソファ席も</figcaption></figure></div></section>
     <section class="soft" id="access"><div class="section access"><div><div class="section-label">ACCESS</div><h2>BAR ZERO 八王子</h2></div><div><p>〒192-0084<br>東京都八王子市三崎町9-11<br>ホームマックス BLDⅡ</p><p class="muted">焼肉ホルモン恭やの上</p><a class="button" href="https://www.google.com/maps/search/?api=1&amp;query=東京都八王子市三崎町9-11+BAR+ZERO" target="_blank" rel="noopener noreferrer">Google マップで見る <span aria-hidden="true">↗</span><span class="sr-only">（新しいタブで開きます）</span></a></div></div></section>
     <section class="closing closing-note" id="inquiry" aria-label="お問い合わせ"><div class="hero-inquiry"><p>イベントについてのお問い合わせは、<br>お気軽にメッセージください。</p><a class="button instagram-button" href="https://www.instagram.com/djmiwachan?stkn=MWR3ZnlyeGlrenVkNQ==" target="_blank" rel="noopener noreferrer">Instagramでメッセージ<span class="sr-only">（新しいタブで開きます）</span></a></div></section>
   </main>
+  <script>
+  (function(){
+    const events={
+      "2026-12-05":{title:"Hang Out",time:"15:00〜21:00",href:"#next-event"},
+      "2026-12-12":{title:"M’s Disco Party",time:"14:00〜18:00",href:"#ms-disco-party"},
+      "2026-12-19":{title:"Breakthrough All Mix Party",time:"14:00〜20:00",href:"#upcoming"},
+      "2027-01-09":{title:"Hang Out NEW YEAR PARTY",time:"14:00〜20:00",href:"#newyear"}
+    };
+    const grid=document.getElementById("weekend-grid");
+    const monthTitle=document.getElementById("weekend-month");
+    let year=2026,month=11;
+    function render(){
+      monthTitle.textContent=year+"年"+(month+1)+"月";
+      grid.replaceChildren();
+      for(const [name,cls] of [["土曜日","sat"],["日曜日","sun"]]){
+        const el=document.createElement("div");el.className="weekend-heading "+cls;el.textContent=name;grid.appendChild(el);
+      }
+      const last=new Date(year,month+1,0).getDate();
+      const saturdays=[],sundays=[];
+      for(let d=1;d<=last;d++){
+        const weekday=new Date(year,month,d).getDay();
+        if(weekday===6)saturdays.push(d);
+        if(weekday===0)sundays.push(d);
+      }
+      const count=Math.max(saturdays.length,sundays.length);
+      for(let i=0;i<count;i++){
+        for(const days of [saturdays,sundays]){
+          const d=days[i],card=document.createElement("div");
+          card.className="weekend-card";
+          if(d){
+            const key=year+"-"+String(month+1).padStart(2,"0")+"-"+String(d).padStart(2,"0");
+            const event=events[key];
+            if(event)card.classList.add("has-event");
+            const date=document.createElement("span");date.className="weekend-date";date.textContent=d+"日";card.appendChild(date);
+            if(event){
+              const link=document.createElement("a");link.href=event.href;link.textContent=event.title;card.appendChild(link);
+              const time=document.createElement("small");time.textContent=event.time;card.appendChild(time);
+            }else{
+              const empty=document.createElement("span");empty.className="weekend-empty";empty.textContent="予定なし";card.appendChild(empty);
+            }
+          }
+          grid.appendChild(card);
+        }
+      }
+    }
+    function move(delta){month+=delta;if(month<0){month=11;year--}else if(month>11){month=0;year++}render()}
+    document.getElementById("weekend-prev").addEventListener("click",()=>move(-1));
+    document.getElementById("weekend-next").addEventListener("click",()=>move(1));
+    render();
+  })();
+  </script>
+
   <footer><span>© 2026 BAR ZERO 八王子</span><div id="contact" hidden></div><a href="#top">ページ上部へ ↑</a></footer>
 </body>
 </html>
