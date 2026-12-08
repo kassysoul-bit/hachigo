@@ -160,6 +160,31 @@
   </script>
 
   <footer><span>© 2026 BAR ZERO 八王子</span><div id="contact" hidden></div><a href="#top">ページ上部へ ↑</a></footer>
+  <script>
+  (function () {
+    const button = document.querySelector('#inquiry .instagram-button');
+    if (!button || button.dataset.inquiryTrackingBound === 'true') return;
+    button.dataset.inquiryTrackingBound = 'true';
+
+    button.addEventListener('click', function () {
+      if (typeof window.fbq !== 'function') return;
+      try {
+        const params = new URLSearchParams(location.search);
+        const isMsAd =
+          params.get('utm_source') === 'meta' &&
+          params.get('utm_medium') === 'paid_social' &&
+          params.get('utm_campaign') === 'ms_disco_party_20261212';
+
+        window.fbq('trackCustom', 'InstagramInquiryClick', {
+          campaign: isMsAd ? 'ms_disco_party_20261212' : 'unclassified',
+          channel: 'instagram'
+        });
+      } catch (_) {
+        // 計測に失敗してもリンク本来の動作を維持する。
+      }
+    });
+  })();
+  </script>
 </body>
 </html>
 
