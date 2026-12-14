@@ -33,6 +33,7 @@
     .weekend-date{display:block;font-weight:700;margin-bottom:6px}
     .weekend-card a{display:block;color:#a9ddff;font-weight:700;overflow-wrap:anywhere;text-decoration:underline}
     .weekend-card small{display:block;margin-top:5px;opacity:.88}
+    .weekend-ended{font-size:14px;overflow-wrap:anywhere;color:#ccd2dc}
     .weekend-empty{font-size:13px;opacity:.7}
     @media(max-width:390px){.weekend-card{padding:9px;min-height:90px}.weekend-grid{gap:6px}.weekend-card a{font-size:13px}.weekend-toolbar button{width:40px;height:40px}}
     #upcoming .event-flyers figcaption { text-align: center; }
@@ -121,6 +122,8 @@
   <script>
   (function(){
     const events={
+      "2026-12-05":{title:"Hang Out"},
+      "2026-12-12":{title:"M’s Disco Party"},
       "2026-12-19":{title:"Breakthrough All Mix Party",time:"14:00〜20:00",href:"#upcoming"},
       "2026-12-27":{title:"DISCO THE 納会",time:"14:00〜18:00",href:"#disco-noukai"},
       "2027-01-09":{title:"Hang Out NEW YEAR PARTY",time:"14:00〜20:00",href:"#newyear"}
@@ -152,10 +155,14 @@
           card.className="weekend-card";
           if(d){
             const key=year+"-"+String(month+1).padStart(2,"0")+"-"+String(d).padStart(2,"0");
-            const event=key>=todayKey?events[key]:undefined;
-            if(event)card.classList.add("has-event");
+            const event=key>=todayKey || key.startsWith("2026-12-") ? events[key] : undefined;
+            const ended=event && (!event.href || key<todayKey);
+            if(event && !ended)card.classList.add("has-event");
             const date=document.createElement("span");date.className="weekend-date";date.textContent=d+"日";card.appendChild(date);
-            if(event){
+            if(ended){
+              const title=document.createElement("span");title.className="weekend-ended";title.textContent=event.title;card.appendChild(title);
+              const status=document.createElement("small");status.textContent="終了";card.appendChild(status);
+            }else if(event){
               const link=document.createElement("a");link.href=event.href;link.textContent=event.title;card.appendChild(link);
               const time=document.createElement("small");time.textContent=event.time;card.appendChild(time);
             }else{
